@@ -1,0 +1,2618 @@
+[
+  {
+    "id": "incline_smith_machine_decline_press",
+    "name": "Incline Smith machine Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Incline Smith machine Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_smith_machine_decline_press",
+    "name": "Alternating Smith machine Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating Smith machine Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_smith_machine_decline_press",
+    "name": "Explosive Smith machine Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive Smith machine Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "barbell_fly",
+    "name": "Barbell Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Barbell Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_barbell_fly",
+    "name": "Incline Barbell Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Incline Barbell Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_barbell_fly",
+    "name": "Decline Barbell Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Decline Barbell Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_barbell_fly",
+    "name": "Single Arm Barbell Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Barbell Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_barbell_fly",
+    "name": "Alternating Barbell Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating Barbell Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "dumbbell_fly",
+    "name": "Dumbbell Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Dumbbell Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_dumbbell_fly",
+    "name": "Seated Dumbbell Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Seated Dumbbell Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_dumbbell_fly",
+    "name": "Incline Dumbbell Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Incline Dumbbell Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_dumbbell_fly",
+    "name": "Tempo Dumbbell Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Tempo Dumbbell Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "kettlebell_fly",
+    "name": "Kettlebell Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Kettlebell Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_kettlebell_fly",
+    "name": "Incline Kettlebell Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Incline Kettlebell Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_kettlebell_fly",
+    "name": "Single Arm Kettlebell Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Single Arm Kettlebell Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_kettlebell_fly",
+    "name": "Alternating Kettlebell Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Alternating Kettlebell Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_kettlebell_fly",
+    "name": "Pause Kettlebell Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Pause Kettlebell Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_kettlebell_fly",
+    "name": "Explosive Kettlebell Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Explosive Kettlebell Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "cable_fly",
+    "name": "Cable Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Cable Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_cable_fly",
+    "name": "Standing Cable Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Standing Cable Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_cable_fly",
+    "name": "Incline Cable Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Incline Cable Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_cable_fly",
+    "name": "Pause Cable Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Pause Cable Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_cable_fly",
+    "name": "Tempo Cable Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Tempo Cable Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_cable_fly",
+    "name": "Explosive Cable Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive Cable Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "machine_fly",
+    "name": "Machine Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "machine",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Machine Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "fly",
+    "name": "Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm__fly",
+    "name": "Single Arm  Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm  Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating__fly",
+    "name": "Alternating  Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating  Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo__fly",
+    "name": "Tempo  Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "body_only",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Tempo  Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "bands_fly",
+    "name": "Bands Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Bands Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_bands_fly",
+    "name": "Incline Bands Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "bands",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Incline Bands Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_bands_fly",
+    "name": "Alternating Bands Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating Bands Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_bands_fly",
+    "name": "Tempo Bands Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Tempo Bands Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "medicine_ball_fly",
+    "name": "Medicine ball Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Medicine ball Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_medicine_ball_fly",
+    "name": "Incline Medicine ball Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Incline Medicine ball Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_medicine_ball_fly",
+    "name": "Decline Medicine ball Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Decline Medicine ball Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_medicine_ball_fly",
+    "name": "Pause Medicine ball Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Pause Medicine ball Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_medicine_ball_fly",
+    "name": "Explosive Medicine ball Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Explosive Medicine ball Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "smith_machine_fly",
+    "name": "Smith machine Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "smith_machine",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Smith machine Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_smith_machine_fly",
+    "name": "Incline Smith machine Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "smith_machine",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Incline Smith machine Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_smith_machine_fly",
+    "name": "Decline Smith machine Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Decline Smith machine Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_smith_machine_fly",
+    "name": "Explosive Smith machine Fly",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "isolation",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive Smith machine Fly.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_fly.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "barbell_push_up",
+    "name": "Barbell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Barbell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_barbell_push_up",
+    "name": "Seated Barbell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Seated Barbell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_barbell_push_up",
+    "name": "Incline Barbell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Incline Barbell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_barbell_push_up",
+    "name": "Decline Barbell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Decline Barbell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_barbell_push_up",
+    "name": "Single Arm Barbell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Single Arm Barbell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_barbell_push_up",
+    "name": "Pause Barbell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Pause Barbell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_barbell_push_up",
+    "name": "Tempo Barbell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Tempo Barbell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_barbell_push_up",
+    "name": "Explosive Barbell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Explosive Barbell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "dumbbell_push_up",
+    "name": "Dumbbell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Dumbbell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_dumbbell_push_up",
+    "name": "Incline Dumbbell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Incline Dumbbell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_dumbbell_push_up",
+    "name": "Decline Dumbbell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Decline Dumbbell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_dumbbell_push_up",
+    "name": "Explosive Dumbbell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Explosive Dumbbell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "kettlebell_push_up",
+    "name": "Kettlebell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Kettlebell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_kettlebell_push_up",
+    "name": "Seated Kettlebell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Seated Kettlebell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_kettlebell_push_up",
+    "name": "Incline Kettlebell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Incline Kettlebell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_kettlebell_push_up",
+    "name": "Decline Kettlebell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Decline Kettlebell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_kettlebell_push_up",
+    "name": "Single Arm Kettlebell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Single Arm Kettlebell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_kettlebell_push_up",
+    "name": "Alternating Kettlebell Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Alternating Kettlebell Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "cable_push_up",
+    "name": "Cable Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Cable Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_cable_push_up",
+    "name": "Seated Cable Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Seated Cable Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_cable_push_up",
+    "name": "Incline Cable Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Incline Cable Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_cable_push_up",
+    "name": "Alternating Cable Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Alternating Cable Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_cable_push_up",
+    "name": "Explosive Cable Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Explosive Cable Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "machine_push_up",
+    "name": "Machine Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "machine",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Machine Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "push_up",
+    "name": "Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated__push_up",
+    "name": "Seated  Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Seated  Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm__push_up",
+    "name": "Single Arm  Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm  Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo__push_up",
+    "name": "Tempo  Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Tempo  Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "bands_push_up",
+    "name": "Bands Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Bands Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_bands_push_up",
+    "name": "Standing Bands Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Standing Bands Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_bands_push_up",
+    "name": "Tempo Bands Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Tempo Bands Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_bands_push_up",
+    "name": "Explosive Bands Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Explosive Bands Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "medicine_ball_push_up",
+    "name": "Medicine ball Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Medicine ball Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_medicine_ball_push_up",
+    "name": "Explosive Medicine ball Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive Medicine ball Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "smith_machine_push_up",
+    "name": "Smith machine Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Smith machine Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_smith_machine_push_up",
+    "name": "Standing Smith machine Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Standing Smith machine Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_smith_machine_push_up",
+    "name": "Seated Smith machine Push Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Seated Smith machine Push Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_push_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "barbell_pullover",
+    "name": "Barbell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Barbell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_barbell_pullover",
+    "name": "Decline Barbell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Decline Barbell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_barbell_pullover",
+    "name": "Pause Barbell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Pause Barbell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "dumbbell_pullover",
+    "name": "Dumbbell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Dumbbell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_dumbbell_pullover",
+    "name": "Standing Dumbbell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Standing Dumbbell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_dumbbell_pullover",
+    "name": "Seated Dumbbell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Seated Dumbbell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_dumbbell_pullover",
+    "name": "Decline Dumbbell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Decline Dumbbell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_dumbbell_pullover",
+    "name": "Single Arm Dumbbell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Dumbbell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_dumbbell_pullover",
+    "name": "Alternating Dumbbell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Alternating Dumbbell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_dumbbell_pullover",
+    "name": "Explosive Dumbbell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive Dumbbell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "kettlebell_pullover",
+    "name": "Kettlebell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Kettlebell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_kettlebell_pullover",
+    "name": "Seated Kettlebell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Seated Kettlebell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_kettlebell_pullover",
+    "name": "Decline Kettlebell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Decline Kettlebell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_kettlebell_pullover",
+    "name": "Single Arm Kettlebell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Single Arm Kettlebell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_kettlebell_pullover",
+    "name": "Tempo Kettlebell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Tempo Kettlebell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_kettlebell_pullover",
+    "name": "Explosive Kettlebell Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Explosive Kettlebell Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "cable_pullover",
+    "name": "Cable Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Cable Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_cable_pullover",
+    "name": "Tempo Cable Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Tempo Cable Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "machine_pullover",
+    "name": "Machine Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "machine",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Machine Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pullover",
+    "name": "Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "body_only",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm__pullover",
+    "name": "Single Arm  Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm  Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  }
+]

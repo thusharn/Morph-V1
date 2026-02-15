@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "alternating__pullover",
+    "name": "Alternating  Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating  Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "bands_pullover",
+    "name": "Bands Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Bands Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_bands_pullover",
+    "name": "Standing Bands Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Standing Bands Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_bands_pullover",
+    "name": "Incline Bands Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Incline Bands Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_bands_pullover",
+    "name": "Single Arm Bands Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "bands",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Single Arm Bands Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_bands_pullover",
+    "name": "Alternating Bands Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating Bands Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_bands_pullover",
+    "name": "Pause Bands Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Pause Bands Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_bands_pullover",
+    "name": "Tempo Bands Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "bands",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Tempo Bands Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "medicine_ball_pullover",
+    "name": "Medicine ball Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Medicine ball Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_medicine_ball_pullover",
+    "name": "Standing Medicine ball Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Standing Medicine ball Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_medicine_ball_pullover",
+    "name": "Incline Medicine ball Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Incline Medicine ball Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_medicine_ball_pullover",
+    "name": "Tempo Medicine ball Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Tempo Medicine ball Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "smith_machine_pullover",
+    "name": "Smith machine Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Smith machine Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_smith_machine_pullover",
+    "name": "Standing Smith machine Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Standing Smith machine Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_smith_machine_pullover",
+    "name": "Seated Smith machine Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "smith_machine",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Seated Smith machine Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_smith_machine_pullover",
+    "name": "Decline Smith machine Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "smith_machine",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Decline Smith machine Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_smith_machine_pullover",
+    "name": "Single Arm Smith machine Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Smith machine Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_smith_machine_pullover",
+    "name": "Alternating Smith machine Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating Smith machine Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_smith_machine_pullover",
+    "name": "Explosive Smith machine Pullover",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "movementType": "isolation",
+    "equipment": "smith_machine",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Explosive Smith machine Pullover.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_pullover.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "barbell_deadlift",
+    "name": "Barbell Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Barbell Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_barbell_deadlift",
+    "name": "Seated Barbell Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Seated Barbell Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_barbell_deadlift",
+    "name": "Single Arm Barbell Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Barbell Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_barbell_deadlift",
+    "name": "Pause Barbell Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Pause Barbell Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "dumbbell_deadlift",
+    "name": "Dumbbell Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Dumbbell Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_dumbbell_deadlift",
+    "name": "Decline Dumbbell Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Decline Dumbbell Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_dumbbell_deadlift",
+    "name": "Alternating Dumbbell Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Alternating Dumbbell Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_dumbbell_deadlift",
+    "name": "Pause Dumbbell Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Pause Dumbbell Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_dumbbell_deadlift",
+    "name": "Tempo Dumbbell Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Tempo Dumbbell Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "kettlebell_deadlift",
+    "name": "Kettlebell Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Kettlebell Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_kettlebell_deadlift",
+    "name": "Seated Kettlebell Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Seated Kettlebell Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_kettlebell_deadlift",
+    "name": "Incline Kettlebell Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Incline Kettlebell Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_kettlebell_deadlift",
+    "name": "Single Arm Kettlebell Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Kettlebell Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_kettlebell_deadlift",
+    "name": "Alternating Kettlebell Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Alternating Kettlebell Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "cable_deadlift",
+    "name": "Cable Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Cable Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_cable_deadlift",
+    "name": "Standing Cable Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Standing Cable Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_cable_deadlift",
+    "name": "Seated Cable Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Seated Cable Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_cable_deadlift",
+    "name": "Single Arm Cable Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Cable Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_cable_deadlift",
+    "name": "Alternating Cable Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating Cable Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "deadlift",
+    "name": "Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing__deadlift",
+    "name": "Standing  Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Standing  Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating__deadlift",
+    "name": "Alternating  Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Alternating  Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause__deadlift",
+    "name": "Pause  Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Pause  Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive__deadlift",
+    "name": "Explosive  Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive  Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "bands_deadlift",
+    "name": "Bands Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Bands Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_bands_deadlift",
+    "name": "Seated Bands Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Seated Bands Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_bands_deadlift",
+    "name": "Incline Bands Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Incline Bands Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_bands_deadlift",
+    "name": "Decline Bands Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Decline Bands Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_bands_deadlift",
+    "name": "Single Arm Bands Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Bands Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_bands_deadlift",
+    "name": "Alternating Bands Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating Bands Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_bands_deadlift",
+    "name": "Explosive Bands Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Explosive Bands Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "medicine_ball_deadlift",
+    "name": "Medicine ball Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Medicine ball Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_medicine_ball_deadlift",
+    "name": "Seated Medicine ball Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Seated Medicine ball Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_medicine_ball_deadlift",
+    "name": "Alternating Medicine ball Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating Medicine ball Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_medicine_ball_deadlift",
+    "name": "Pause Medicine ball Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Pause Medicine ball Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "smith_machine_deadlift",
+    "name": "Smith machine Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Smith machine Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_smith_machine_deadlift",
+    "name": "Seated Smith machine Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Seated Smith machine Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_smith_machine_deadlift",
+    "name": "Single Arm Smith machine Deadlift",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "quadriceps"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Smith machine Deadlift.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_deadlift.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "barbell_row",
+    "name": "Barbell Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Barbell Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_barbell_row",
+    "name": "Standing Barbell Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Standing Barbell Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_barbell_row",
+    "name": "Incline Barbell Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Incline Barbell Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_barbell_row",
+    "name": "Decline Barbell Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Decline Barbell Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_barbell_row",
+    "name": "Alternating Barbell Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Alternating Barbell Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_barbell_row",
+    "name": "Pause Barbell Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Pause Barbell Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "dumbbell_row",
+    "name": "Dumbbell Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Dumbbell Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_dumbbell_row",
+    "name": "Decline Dumbbell Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Decline Dumbbell Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_dumbbell_row",
+    "name": "Single Arm Dumbbell Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Dumbbell Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_dumbbell_row",
+    "name": "Explosive Dumbbell Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive Dumbbell Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "kettlebell_row",
+    "name": "Kettlebell Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Kettlebell Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_kettlebell_row",
+    "name": "Incline Kettlebell Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Incline Kettlebell Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_kettlebell_row",
+    "name": "Single Arm Kettlebell Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Kettlebell Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_kettlebell_row",
+    "name": "Tempo Kettlebell Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Tempo Kettlebell Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_kettlebell_row",
+    "name": "Explosive Kettlebell Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive Kettlebell Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "cable_row",
+    "name": "Cable Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Cable Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_cable_row",
+    "name": "Incline Cable Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Incline Cable Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_cable_row",
+    "name": "Single Arm Cable Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Cable Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_cable_row",
+    "name": "Alternating Cable Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Alternating Cable Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_cable_row",
+    "name": "Pause Cable Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Pause Cable Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_cable_row",
+    "name": "Explosive Cable Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive Cable Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "machine_row",
+    "name": "Machine Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Machine Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "row",
+    "name": "Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing__row",
+    "name": "Standing  Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Standing  Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated__row",
+    "name": "Seated  Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Seated  Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm__row",
+    "name": "Single Arm  Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm  Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo__row",
+    "name": "Tempo  Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Tempo  Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "bands_row",
+    "name": "Bands Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Bands Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_bands_row",
+    "name": "Standing Bands Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Standing Bands Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_bands_row",
+    "name": "Seated Bands Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Seated Bands Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_bands_row",
+    "name": "Alternating Bands Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating Bands Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_bands_row",
+    "name": "Tempo Bands Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Tempo Bands Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_bands_row",
+    "name": "Explosive Bands Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive Bands Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "medicine_ball_row",
+    "name": "Medicine ball Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Medicine ball Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_medicine_ball_row",
+    "name": "Standing Medicine ball Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Standing Medicine ball Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_medicine_ball_row",
+    "name": "Incline Medicine ball Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Incline Medicine ball Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_medicine_ball_row",
+    "name": "Single Arm Medicine ball Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Single Arm Medicine ball Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_medicine_ball_row",
+    "name": "Pause Medicine ball Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Pause Medicine ball Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_medicine_ball_row",
+    "name": "Explosive Medicine ball Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Explosive Medicine ball Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "smith_machine_row",
+    "name": "Smith machine Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Smith machine Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_smith_machine_row",
+    "name": "Tempo Smith machine Row",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Tempo Smith machine Row.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_row.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "barbell_pull_up",
+    "name": "Barbell Pull Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Barbell Pull Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_pull_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_barbell_pull_up",
+    "name": "Incline Barbell Pull Up",
+    "category": "strength",
+    "primaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids"
+    ],
+    "secondaryMuscles": [
+      "trapezius",
+      "erector spinae",
+      "biceps brachii"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Incline Barbell Pull Up.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_pull_up.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  }
+]

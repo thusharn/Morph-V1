@@ -1,0 +1,283 @@
+.luma-page {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: var(--color-bg-primary);
+}
+
+/* Header */
+.luma-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-4);
+    padding-top: calc(var(--safe-area-top) + var(--space-4));
+    border-bottom: 1px solid var(--color-border);
+    background: radial-gradient(ellipse 100% 200% at 50% -50%, rgba(245, 166, 35, 0.08) 0%, transparent 50%);
+}
+
+.luma-brand {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.luma-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: var(--color-accent);
+    border-radius: var(--radius-full);
+    color: var(--color-text-inverse);
+    box-shadow: var(--shadow-glow);
+}
+
+.luma-title {
+    display: flex;
+    flex-direction: column;
+}
+
+.luma-title h1 {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-primary);
+}
+
+.luma-status {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-secondary);
+}
+
+/* Messages */
+.luma-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: var(--space-4);
+}
+
+/* Welcome state */
+.luma-welcome {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: var(--space-8) 0;
+}
+
+.welcome-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    background: var(--color-accent-muted);
+    border-radius: var(--radius-full);
+    color: var(--color-accent);
+    margin-bottom: var(--space-4);
+}
+
+.luma-welcome h2 {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--space-2);
+}
+
+.luma-welcome p {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    max-width: 280px;
+    margin-bottom: var(--space-8);
+}
+
+/* Prompt cards */
+.prompt-cards {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    width: 100%;
+    max-width: 360px;
+}
+
+.prompt-card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    width: 100%;
+    padding: var(--space-3) var(--space-4);
+    background: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all var(--duration-fast) var(--ease-out-expo);
+    text-align: left;
+}
+
+.prompt-card:hover {
+    background: var(--color-bg-tertiary);
+    border-color: var(--color-border-hover);
+}
+
+.prompt-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: var(--radius-md);
+    flex-shrink: 0;
+}
+
+.prompt-text {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-primary);
+    line-height: var(--line-height-normal);
+}
+
+/* Messages list */
+.messages-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.message {
+    display: flex;
+    gap: var(--space-2);
+    max-width: 85%;
+}
+
+.message.user {
+    flex-direction: row-reverse;
+    margin-left: auto;
+}
+
+.message-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    background: var(--color-accent);
+    border-radius: var(--radius-full);
+    color: var(--color-text-inverse);
+    flex-shrink: 0;
+}
+
+.message-bubble {
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-lg);
+    font-size: var(--font-size-sm);
+    line-height: var(--line-height-relaxed);
+}
+
+.message.assistant .message-bubble {
+    background: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+    color: var(--color-text-primary);
+}
+
+.message.user .message-bubble {
+    background: var(--color-accent);
+    color: var(--color-text-inverse);
+}
+
+.message-bubble p {
+    white-space: pre-wrap;
+}
+
+/* Typing indicator */
+.message-bubble.typing {
+    display: flex;
+    gap: 4px;
+    padding: var(--space-3) var(--space-4);
+}
+
+.typing-dot {
+    width: 6px;
+    height: 6px;
+    background: var(--color-text-tertiary);
+    border-radius: 50%;
+    animation: typingDot 1.4s infinite ease-in-out;
+}
+
+.typing-dot:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.typing-dot:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes typingDot {
+
+    0%,
+    60%,
+    100% {
+        transform: translateY(0);
+        opacity: 0.4;
+    }
+
+    30% {
+        transform: translateY(-4px);
+        opacity: 1;
+    }
+}
+
+/* Input area */
+.luma-input-area {
+    padding: var(--space-4);
+    padding-bottom: calc(var(--safe-area-bottom) + var(--space-4));
+    border-top: 1px solid var(--color-border);
+    background: var(--color-bg-primary);
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-2);
+    background: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+}
+
+.luma-input {
+    flex: 1;
+    padding: var(--space-2) var(--space-3);
+    background: transparent;
+    border: none;
+    outline: none;
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    color: var(--color-text-primary);
+}
+
+.luma-input::placeholder {
+    color: var(--color-text-tertiary);
+}
+
+.send-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: var(--color-bg-tertiary);
+    border: none;
+    border-radius: var(--radius-full);
+    color: var(--color-text-tertiary);
+    cursor: pointer;
+    transition: all var(--duration-fast);
+}
+
+.send-btn.active {
+    background: var(--color-accent);
+    color: var(--color-text-inverse);
+    box-shadow: var(--shadow-glow);
+}
+
+.send-btn:disabled {
+    cursor: not-allowed;
+}

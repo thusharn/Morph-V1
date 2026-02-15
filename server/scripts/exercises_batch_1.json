@@ -1,0 +1,2638 @@
+[
+  {
+    "id": "barbell_bench_press",
+    "name": "Barbell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Barbell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_barbell_bench_press",
+    "name": "Seated Barbell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Seated Barbell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_barbell_bench_press",
+    "name": "Decline Barbell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Decline Barbell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_barbell_bench_press",
+    "name": "Single Arm Barbell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Barbell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_barbell_bench_press",
+    "name": "Alternating Barbell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating Barbell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_barbell_bench_press",
+    "name": "Tempo Barbell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Tempo Barbell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_barbell_bench_press",
+    "name": "Explosive Barbell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive Barbell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "dumbbell_bench_press",
+    "name": "Dumbbell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Dumbbell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_dumbbell_bench_press",
+    "name": "Standing Dumbbell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Standing Dumbbell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_dumbbell_bench_press",
+    "name": "Alternating Dumbbell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating Dumbbell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_dumbbell_bench_press",
+    "name": "Tempo Dumbbell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Tempo Dumbbell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "kettlebell_bench_press",
+    "name": "Kettlebell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Kettlebell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_kettlebell_bench_press",
+    "name": "Alternating Kettlebell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating Kettlebell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_kettlebell_bench_press",
+    "name": "Pause Kettlebell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Pause Kettlebell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_kettlebell_bench_press",
+    "name": "Tempo Kettlebell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Tempo Kettlebell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_kettlebell_bench_press",
+    "name": "Explosive Kettlebell Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive Kettlebell Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "cable_bench_press",
+    "name": "Cable Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Cable Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_cable_bench_press",
+    "name": "Standing Cable Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Standing Cable Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_cable_bench_press",
+    "name": "Seated Cable Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Seated Cable Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_cable_bench_press",
+    "name": "Single Arm Cable Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Cable Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_cable_bench_press",
+    "name": "Tempo Cable Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Tempo Cable Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_cable_bench_press",
+    "name": "Explosive Cable Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Explosive Cable Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "machine_bench_press",
+    "name": "Machine Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Machine Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "bench_press",
+    "name": "Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing__bench_press",
+    "name": "Standing  Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Standing  Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "bands_bench_press",
+    "name": "Bands Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Bands Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_bands_bench_press",
+    "name": "Single Arm Bands Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Bands Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_bands_bench_press",
+    "name": "Pause Bands Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Pause Bands Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_bands_bench_press",
+    "name": "Explosive Bands Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive Bands Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "medicine_ball_bench_press",
+    "name": "Medicine ball Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Medicine ball Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_medicine_ball_bench_press",
+    "name": "Standing Medicine ball Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Standing Medicine ball Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_medicine_ball_bench_press",
+    "name": "Pause Medicine ball Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Pause Medicine ball Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_medicine_ball_bench_press",
+    "name": "Tempo Medicine ball Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Tempo Medicine ball Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "smith_machine_bench_press",
+    "name": "Smith machine Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Smith machine Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_smith_machine_bench_press",
+    "name": "Standing Smith machine Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Standing Smith machine Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_smith_machine_bench_press",
+    "name": "Pause Smith machine Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Pause Smith machine Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_smith_machine_bench_press",
+    "name": "Tempo Smith machine Bench Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Tempo Smith machine Bench Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_bench_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "barbell_incline_press",
+    "name": "Barbell Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Barbell Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_barbell_incline_press",
+    "name": "Standing Barbell Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Standing Barbell Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_barbell_incline_press",
+    "name": "Single Arm Barbell Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Barbell Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "dumbbell_incline_press",
+    "name": "Dumbbell Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Dumbbell Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_dumbbell_incline_press",
+    "name": "Standing Dumbbell Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Standing Dumbbell Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_dumbbell_incline_press",
+    "name": "Incline Dumbbell Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Incline Dumbbell Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_dumbbell_incline_press",
+    "name": "Alternating Dumbbell Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Alternating Dumbbell Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "kettlebell_incline_press",
+    "name": "Kettlebell Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Kettlebell Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_kettlebell_incline_press",
+    "name": "Incline Kettlebell Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Incline Kettlebell Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_kettlebell_incline_press",
+    "name": "Single Arm Kettlebell Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Kettlebell Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_kettlebell_incline_press",
+    "name": "Alternating Kettlebell Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Alternating Kettlebell Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "cable_incline_press",
+    "name": "Cable Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Cable Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_cable_incline_press",
+    "name": "Standing Cable Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Standing Cable Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_cable_incline_press",
+    "name": "Decline Cable Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Decline Cable Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_cable_incline_press",
+    "name": "Alternating Cable Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Alternating Cable Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_cable_incline_press",
+    "name": "Explosive Cable Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive Cable Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "machine_incline_press",
+    "name": "Machine Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "machine",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Machine Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_press",
+    "name": "Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing__incline_press",
+    "name": "Standing  Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Standing  Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "bands_incline_press",
+    "name": "Bands Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Bands Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_bands_incline_press",
+    "name": "Standing Bands Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Standing Bands Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_bands_incline_press",
+    "name": "Incline Bands Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Incline Bands Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "medicine_ball_incline_press",
+    "name": "Medicine ball Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Medicine ball Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_medicine_ball_incline_press",
+    "name": "Seated Medicine ball Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Seated Medicine ball Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_medicine_ball_incline_press",
+    "name": "Decline Medicine ball Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Decline Medicine ball Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_medicine_ball_incline_press",
+    "name": "Single Arm Medicine ball Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Single Arm Medicine ball Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "smith_machine_incline_press",
+    "name": "Smith machine Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Smith machine Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_smith_machine_incline_press",
+    "name": "Incline Smith machine Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Incline Smith machine Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_smith_machine_incline_press",
+    "name": "Single Arm Smith machine Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Single Arm Smith machine Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_smith_machine_incline_press",
+    "name": "Alternating Smith machine Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating Smith machine Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_smith_machine_incline_press",
+    "name": "Pause Smith machine Incline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior",
+      "anterior deltoid",
+      "lateral deltoid"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Pause Smith machine Incline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_incline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "barbell_decline_press",
+    "name": "Barbell Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Barbell Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_barbell_decline_press",
+    "name": "Decline Barbell Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Decline Barbell Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_barbell_decline_press",
+    "name": "Pause Barbell Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Pause Barbell Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_barbell_decline_press",
+    "name": "Explosive Barbell Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Explosive Barbell Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "dumbbell_decline_press",
+    "name": "Dumbbell Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Dumbbell Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_dumbbell_decline_press",
+    "name": "Seated Dumbbell Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Seated Dumbbell Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_dumbbell_decline_press",
+    "name": "Incline Dumbbell Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Incline Dumbbell Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_dumbbell_decline_press",
+    "name": "Single Arm Dumbbell Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Single Arm Dumbbell Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_dumbbell_decline_press",
+    "name": "Pause Dumbbell Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Pause Dumbbell Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "kettlebell_decline_press",
+    "name": "Kettlebell Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Kettlebell Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "seated_kettlebell_decline_press",
+    "name": "Seated Kettlebell Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Seated Kettlebell Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/seated_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "incline_kettlebell_decline_press",
+    "name": "Incline Kettlebell Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Incline Kettlebell Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/incline_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_kettlebell_decline_press",
+    "name": "Single Arm Kettlebell Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Single Arm Kettlebell Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_kettlebell_decline_press",
+    "name": "Pause Kettlebell Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Pause Kettlebell Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "cable_decline_press",
+    "name": "Cable Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Cable Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_cable_decline_press",
+    "name": "Decline Cable Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Decline Cable Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "single_arm_cable_decline_press",
+    "name": "Single Arm Cable Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Single Arm Cable Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/single_arm_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "machine_decline_press",
+    "name": "Machine Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Machine Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_press",
+    "name": "Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo__decline_press",
+    "name": "Tempo  Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Tempo  Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive__decline_press",
+    "name": "Explosive  Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "body_only",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive  Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "bands_decline_press",
+    "name": "Bands Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Bands Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "standing_bands_decline_press",
+    "name": "Standing Bands Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Standing Bands Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/standing_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "decline_bands_decline_press",
+    "name": "Decline Bands Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Decline Bands Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/decline_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_bands_decline_press",
+    "name": "Pause Bands Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Pause Bands Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_bands_decline_press",
+    "name": "Tempo Bands Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Tempo Bands Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "explosive_bands_decline_press",
+    "name": "Explosive Bands Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "bands",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Explosive Bands Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/explosive_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "medicine_ball_decline_press",
+    "name": "Medicine ball Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Medicine ball Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "alternating_medicine_ball_decline_press",
+    "name": "Alternating Medicine ball Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Alternating Medicine ball Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/alternating_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "pause_medicine_ball_decline_press",
+    "name": "Pause Medicine ball Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Pause Medicine ball Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/pause_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "tempo_medicine_ball_decline_press",
+    "name": "Tempo Medicine ball Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "medicine_ball",
+    "difficulty": "intermediate",
+    "instructions": [
+      "Set up for Tempo Medicine ball Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/tempo_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  },
+  {
+    "id": "smith_machine_decline_press",
+    "name": "Smith machine Decline Press",
+    "category": "strength",
+    "primaryMuscles": [
+      "pectoralis major",
+      "pectoralis minor"
+    ],
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "movementType": "compound",
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "instructions": [
+      "Set up for Smith machine Decline Press.",
+      "Engage core and maintain neutral spine.",
+      "Perform checks for safety.",
+      "Execute movement with control."
+    ],
+    "demoVideoURL": "https://morph.app/demos/_decline_press.mp4",
+    "injuryConsiderations": [
+      "Stop if pain occurs."
+    ]
+  }
+]

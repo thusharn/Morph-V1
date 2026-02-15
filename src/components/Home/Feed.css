@@ -1,0 +1,129 @@
+.feed {
+    display: flex;
+    flex-direction: column;
+}
+
+.post {
+    padding: var(--space-4);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--space-3);
+}
+
+.post-author {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.author-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-full);
+    object-fit: cover;
+}
+
+.author-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.author-name {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-primary);
+}
+
+.author-badge {
+    font-size: var(--font-size-xs);
+    color: var(--color-accent);
+    font-weight: var(--font-weight-medium);
+}
+
+.post-meta {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.post-time {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-tertiary);
+}
+
+.more-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: none;
+    border: none;
+    border-radius: var(--radius-full);
+    color: var(--color-text-tertiary);
+    cursor: pointer;
+    transition: all var(--duration-fast);
+}
+
+.more-button:hover {
+    background: var(--color-bg-tertiary);
+    color: var(--color-text-primary);
+}
+
+.post-content {
+    margin-bottom: var(--space-4);
+}
+
+.post-content p {
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-relaxed);
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-3);
+}
+
+.post-image {
+    width: 100%;
+    border-radius: var(--radius-lg);
+    object-fit: cover;
+    max-height: 300px;
+}
+
+.post-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.action-button {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    background: none;
+    border: none;
+    color: var(--color-text-secondary);
+    font-family: var(--font-family);
+    font-size: var(--font-size-sm);
+    cursor: pointer;
+    transition: color var(--duration-fast);
+}
+
+.action-button:hover {
+    color: var(--color-text-primary);
+}
+
+.action-button.liked {
+    color: var(--color-error);
+}
+
+.action-button.save {
+    margin-left: auto;
+}
+
+.action-button.saved {
+    color: var(--color-accent);
+}

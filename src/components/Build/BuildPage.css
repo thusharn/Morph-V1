@@ -1,0 +1,179 @@
+.build-page-container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+    padding: var(--safe-area-top) var(--space-4) 80px;
+    /* Bottom nav space */
+}
+
+/* Selector View */
+.build-selector {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.selector-header {
+    text-align: center;
+    margin-bottom: var(--space-8);
+}
+
+.selector-title {
+    font-size: var(--font-size-3xl);
+    font-weight: var(--font-weight-bold);
+    background: linear-gradient(135deg, var(--color-text-primary) 0%, var(--color-accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: var(--space-2);
+    letter-spacing: -0.02em;
+}
+
+.selector-subtitle {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-lg);
+}
+
+.cards-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    width: 100%;
+    max-width: 400px;
+}
+
+.category-card {
+    position: relative;
+    width: 100%;
+    height: 120px;
+    border-radius: var(--radius-2xl);
+    border: none;
+    overflow: hidden;
+    cursor: pointer;
+    text-align: left;
+    background: var(--color-bg-elevated);
+    box-shadow: var(--shadow-lg);
+}
+
+.card-bg {
+    position: absolute;
+    inset: 0;
+    opacity: 0.1;
+    transition: opacity var(--duration-normal);
+}
+
+.category-card:hover .card-bg {
+    opacity: 0.15;
+}
+
+.card-content {
+    position: relative;
+    z-index: 2;
+    padding: var(--space-6);
+    display: flex;
+    align-items: center;
+    height: 100%;
+    gap: var(--space-4);
+}
+
+.card-icon-wrapper {
+    width: 56px;
+    height: 56px;
+    border-radius: var(--radius-xl);
+    background: var(--color-text-primary);
+    /* Fallback */
+    /* Dynamic gradient applied in JS via category */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-md);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0) 100%);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Specific icon backgrounds are managed via JS props, but fallback here */
+.category-card:nth-child(1) .card-icon-wrapper {
+    background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+}
+
+.category-card:nth-child(2) .card-icon-wrapper {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.category-card:nth-child(3) .card-icon-wrapper {
+    background: linear-gradient(135deg, #f43f5e 0%, #e11d48 100%);
+}
+
+.card-title {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-1);
+}
+
+.card-desc {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+.card-glow {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    opacity: 0.8;
+}
+
+/* Module View */
+.build-module {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.module-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    margin-bottom: var(--space-6);
+}
+
+.back-btn {
+    padding: var(--space-2);
+    border-radius: var(--radius-full);
+    background: var(--color-bg-secondary);
+    color: var(--color-text-primary);
+    transition: background var(--duration-fast);
+}
+
+.back-btn:hover {
+    background: var(--color-bg-tertiary);
+}
+
+.module-title {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+}
+
+.module-content {
+    flex: 1;
+    overflow-y: auto;
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-xl);
+    padding: var(--space-4);
+    /* Skeleton loading placeholder styles */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.placeholder-text {
+    color: var(--color-text-tertiary);
+    font-style: italic;
+}

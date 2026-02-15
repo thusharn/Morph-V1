@@ -1,0 +1,274 @@
+.track-module {
+    padding: var(--safe-area-top) var(--space-4) 80px;
+    background: var(--color-bg-primary);
+    min-height: 100vh;
+}
+
+.track-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-6);
+}
+
+.track-header h1 {
+    font-size: var(--font-size-2xl);
+    font-weight: bold;
+    color: var(--color-text-primary);
+}
+
+.date-toggle {
+    background: var(--color-bg-secondary);
+    padding: 4px;
+    border-radius: var(--radius-full);
+    display: flex;
+}
+
+.date-toggle button {
+    padding: 6px 12px;
+    border-radius: var(--radius-full);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    transition: all var(--duration-fast);
+}
+
+.date-toggle button.active {
+    background: white;
+    color: var(--color-text-primary);
+    box-shadow: var(--shadow-sm);
+}
+
+.track-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3);
+}
+
+.metric-card {
+    background: var(--color-bg-secondary);
+    padding: 16px;
+    border-radius: var(--radius-xl);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.metric-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.metric-value {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--color-text-primary);
+}
+
+.metric-unit {
+    font-size: 12px;
+    color: var(--color-text-tertiary);
+    margin-left: 4px;
+}
+
+.metric-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+}
+
+.metric-title {
+    font-size: 11px;
+    color: var(--color-text-secondary);
+}
+
+.metric-trend {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.metric-trend.positive {
+    color: #22c55e;
+}
+
+.metric-trend.negative {
+    color: #ef4444;
+}
+
+/* Charts */
+.chart-card {
+    background: white;
+    padding: 20px;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--color-border);
+}
+
+.chart-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.chart-placeholder {
+    height: 150px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f1f5f9;
+}
+
+.bar {
+    width: 8%;
+    background: var(--color-accent);
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    opacity: 0.8;
+}
+
+.bar:hover {
+    opacity: 1;
+}
+
+.chart-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    color: var(--color-text-tertiary);
+    font-size: 12px;
+}
+
+/* History */
+.history-section h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: var(--color-text-primary);
+}
+
+.history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.history-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid var(--color-border);
+}
+
+.history-indicator {
+    width: 4px;
+    height: 40px;
+    border-radius: 2px;
+}
+
+.history-indicator.workout {
+    background: #3b82f6;
+}
+
+.history-indicator.nutrition {
+    background: #10b981;
+}
+
+.history-indicator.recovery {
+    background: #f43f5e;
+}
+
+.history-info {
+    flex: 1;
+}
+
+.history-info h4 {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.history-info p {
+    font-size: 12px;
+    color: var(--color-text-tertiary);
+}
+
+.history-val {
+    font-weight: bold;
+    font-size: 13px;
+    color: var(--color-text-secondary);
+}
+.quick-log-area {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.quick-log-btn {
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    border-radius: 20px;
+    background: white;
+    box-shadow: var(--shadow-sm);
+    text-align: left;
+    transition: all 0.2s;
+    border: 1px solid transparent;
+}
+
+.quick-log-btn:active {
+    transform: scale(0.98);
+    background: var(--color-bg-secondary);
+}
+
+.quick-log-btn.workout .ql-icon {
+    background: #eff6ff;
+    color: #3b82f6;
+}
+
+.quick-log-btn.nutrition .ql-icon {
+    background: #fff7ed;
+    color: #f97316;
+}
+
+.ql-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ql-info {
+    flex: 1;
+    margin-left: 16px;
+}
+
+.ql-info h3 {
+    font-weight: 600;
+    font-size: 16px;
+    color: var(--color-text-primary);
+}
+
+.ql-info p {
+    font-size: 12px;
+    color: var(--color-text-tertiary);
+}
+
+.ql-arrow {
+    color: var(--color-text-tertiary);
+}
